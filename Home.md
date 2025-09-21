@@ -14,17 +14,17 @@ Welcome to the craftpanel wiki!
 
 本mod在右侧界面的物品栏部分增加了制造面板按钮：
 
-<img width="328" height="591" alt="image" src="https://github.com/user-attachments/assets/c7acea4b-6234-4d6b-bd77-10c2067b3731" />
+![1-1](https://github.com/EternalRider/craftpanel/blob/main/wiki/1-1.png)
 
 GM点击后将显示：
 
-![alt](url)
+![1-2](https://github.com/EternalRider/craftpanel/blob/main/wiki/1-2.png)
 
 在这里可以创建元素材料配置界面以及各个合成界面，也可以进入合成界面的编辑状态。
 
 玩家点击后将显示：
 
-![alt](url)
+![1-3](https://github.com/EternalRider/craftpanel/blob/main/wiki/1-3.png)
 
 在这里可以查看各个至少具有“限制”级别权限的合成界面，选择后进入制作状态。
 
