@@ -21,6 +21,7 @@ GM点击后将显示：
 ![1-2](https://github.com/EternalRider/craftpanel/blob/main/wiki/1-2.png)
 
 在这里可以创建元素材料配置界面以及各个合成界面，也可以进入合成界面的编辑状态。
+
 如果选中了一个token，在进入合成界面的制作状态时默认使用该角色。
 
 玩家点击后将显示：
@@ -28,6 +29,7 @@ GM点击后将显示：
 ![1-3](https://github.com/EternalRider/craftpanel/blob/main/wiki/1-3.png)
 
 在这里可以查看各个至少具有“限制”级别权限的合成界面，选择后进入制作状态。
+
 如果选中了一个token，在进入合成界面的制作状态时默认使用该角色。
 
 ## API
